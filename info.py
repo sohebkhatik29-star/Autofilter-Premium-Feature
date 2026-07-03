@@ -17,7 +17,7 @@ def is_enabled(value, default):
 # ============================
 # Bot Information Configuration
 # ============================
-SESSION = environ.get('SESSION', 'ash movie')   # Session name for the bot
+SESSION = environ.get('SESSION', 'ash')   # Session name for the bot
 API_ID = int(environ.get('API_ID', '30720676')) # API ID from my.telegram.org
 API_HASH = environ.get('API_HASH', 'a078e3476750afbd6db7d6c5e5e658d9')  # API Hash from my.telegram.org
 BOT_TOKEN = environ.get('BOT_TOKEN', "8786608330:AAHx-xNlkZEMvPSKxNGCZ5XOJi6ER4dafOg")    # Bot token from @BotFather
@@ -63,12 +63,12 @@ QR_CODE = environ.get('QR_CODE', 'https://o.uguu.se/aeqmoKpo.jpg')    # QR code 
 OWNER_UPI_ID = environ.get('OWNER_UPI_ID', 'sohebkhatik137@oksbi')    # Owner UPI ID for payments
 
 STAR_PREMIUM_PLANS = {
-    30: "7days"
-    170: "1month"
-    200: "2month",    
-    350: "3month", 
-    600: "60month",
-    1500: "lifetime",
+30: "7days" 
+170: "1month"
+200: "2month",    
+350: "3month", 
+600: "60month",
+1500: "lifetime",
 }  # Premium plans with their respective durations in days
 
 # ============================
@@ -76,7 +76,7 @@ STAR_PREMIUM_PLANS = {
 # ============================
 DATABASE_URI = environ.get('DATABASE_URI', "mongodb+srv://sohebkhataik25:sohebkhataik25@cluster0.ewksnis.mongodb.net/?appName=Cluster0")  # MongoDB URI for the database
 DATABASE_NAME = environ.get('DATABASE_NAME', "-1003450954446") # Database name (default: cluster)
-COLLECTION_NAME = environ.get('COLLECTION_NAME', 'ash movie') # Collection name (default: dreamcinezone_files)
+COLLECTION_NAME = environ.get('COLLECTION_NAME', 'ash') # Collection name (default: dreamcinezone_files)
 
 # If MULTIPLE_DB Is True Then Fill DATABASE_URI2 Value Else You Will Get Error.
 MULTIPLE_DB = is_enabled(os.environ.get('MULTIPLE_DB', "False"), False) # Type True For Turn On MULTIPLE DB FUNTION 
