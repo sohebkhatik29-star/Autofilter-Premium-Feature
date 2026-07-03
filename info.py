@@ -20,7 +20,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'ash movie')   # Session name for the bot
 API_ID = int(environ.get('API_ID', '30720676')) # API ID from my.telegram.org
 API_HASH = environ.get('API_HASH', 'a078e3476750afbd6db7d6c5e5e658d9')  # API Hash from my.telegram.org
-BOT_TOKEN = environ.get('BOT_TOKEN', "8672754516:AAG_xII5WT-BWho_-sAIEMFjtdBvKH35r-8")    # Bot token from @BotFather
+BOT_TOKEN = environ.get('BOT_TOKEN', "8786608330:AAHx-xNlkZEMvPSKxNGCZ5XOJi6ER4dafOg")    # Bot token from @BotFather
 
 # ============================
 # Bot Settings Configuration
